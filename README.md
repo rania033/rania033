@@ -15,6 +15,12 @@ I'm passionate about building reliable, scalable and maintainable software solut
 - Java
 - Java EE / JEE
 - Spring Boot
+- ### Backend Development
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Java EE](https://img.shields.io/badge/Java%20EE-007396?style=for-the-badge&logo=oracle&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+
 
 **Frontend Development**
 - JavaScript
