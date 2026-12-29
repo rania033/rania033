@@ -1,5 +1,4 @@
-# rania033
-My Professional Developer Profile
+
 # Hi, I'm Rania Gaaloul! 👋
 
 ### Java Backend Developer | Full-Stack Developer | M.Sc. Computer Science Student
